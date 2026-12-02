@@ -1,0 +1,13 @@
+==================================================
+Name: Heena Ranolia | Roll No: <Your-Roll-No> | Date: Thu, Dec  3, 2026 12:18:10 AM
+==================================================
+CPU Model: N/A
+CPU Cores: 12
+Memory: 15.2 GB Total | 11.1 GB Used
+Top 3 Processes by CPU Usage:
+     UID     PID    PPID  TTY        STIME COMMAND
+   HEENA    1321       1 cons1    00:10:33 /usr/bin/bash --init-file d:\Microsoft VS Code\661626d0e7\resources\app\out\vs\workbench\contrib\terminal\common\scripts/shellIntegration-bash.sh 
+   HEENA    1488    1321 cons1    00:18:10 /bin/bash ./ShellScripts/sysinfo.sh 
+   HEENA     808       1 cons0    23:25:03 /usr/bin/bash --init-file d:\Microsoft VS Code\661626d0e7\resources\app\out\vs\workbench\contrib\terminal\common\scripts/shellIntegration-bash.sh 
+==================================================
+Report generated successfully.
