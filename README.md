@@ -11,4 +11,3 @@ Personal systems, automation, API, and developer portfolio repository built by *
 
 ## Connect
 * **GitHub:** [github.com/heenakrmu0-cpu](https://github.com/heenakrmu0-cpu)
-* **LinkedIn:** [linkedin.com/in/heena-ranolia-467025431](https://www.linkedin.com/in/heena-ranolia-467025431)
